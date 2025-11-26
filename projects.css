@@ -1,0 +1,98 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.yellow {
+    color: yellow;
+}
+.projects {
+    padding: 6rem 4rem;
+    background-color: #000000;
+    color: white;
+}
+
+.projects h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: rgb(255, 255, 255);
+    margin-bottom: 3rem;
+}
+
+.gharse {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background: #1c0000;
+    padding: 2rem;
+    border: 2px solid red;
+    border-radius: 12px;
+    box-shadow: 0 0 15px red;
+    margin-bottom: 3rem;
+}
+
+.gharse .comp {
+    flex: 1;
+    max-width: 45%;
+}
+
+.gharse .comp img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid red;
+    box-shadow: 0 0 10px red;
+}
+
+.gharse .description {
+    flex: 1;
+    font-size: 1.1rem;
+    font-family: "Edu SA Hand", cursive;
+    line-height: 1.6;
+}
+
+.gharse .description button,
+.projects .description .show-more,
+.skills .more-skills .more-skills{
+    margin-top: 1.5rem;
+    padding: 0.7rem 1.5rem;
+    font-size: 1rem;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border: 2px solid red;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.gharse .description button a,
+.projects .description .show-more a ,
+.skills .more-skills .more-skills a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.gharse .description button:hover,
+.projects .description .show-more:hover,
+.skills .more-skills .more-skills:hover {
+    background-color: red;
+    color: rgb(255, 255, 255);
+    box-shadow: 0 0 12px red;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .gharse {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .gharse .comp,
+    .gharse .description {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.skills {
+    width: 100%;
+    padding: 4rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+    background-color: #0d0d0d;
+    color: white;
+    box-sizing: border-box;
+}
+
+.heading {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #333;
+    font-weight: bold;
+}
+
+
+.skills h2 {
+    color: red;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* Containers */
+.webdev,
+.Python,
+.c {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    width: 100%;
+}
+
+/* Image Styling */
+.web-img img,
+.Python-img img,
+.c-img img {
+    width: 100%;
+    max-width: 600px;
+    height: 230px;
+    border-radius: 12px;
+    border: 4px solid red;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.3);
+}
+
+/* Text Styling */
+.web-paragraph,
+.Python-paragraph,
+.c-paragraph {
+    flex: 1;
+    font-size: 1.1rem;
+    font-family: "Edu SA Hand", cursive;
+    line-height: 1.8;
+    max-width: 700px;
+}
+
+/* Order Logic */
+.webdev .web-img {
+    order: 1;
+}
+
+.webdev .web-paragraph {
+    order: 2;
+}
+
+.Python .Python-img {
+    order: 2;
+}
+
+.Python .Python-paragraph {
+    order: 1;
+}
+
+.c .c-img {
+    order: 1;
+}
+
+.c .c-paragraph {
+    order: 2;
+}
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+
+    .webdev,
+    .Python,
+    .c {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .web-paragraph,
+    .Python-paragraph,
+    .c-paragraph {
+        max-width: 100%;
+    }
+
+    .web-img img,
+    .Python-img img,
+    .c-img img {
+        max-width: 100%;
+    }
+
+    .webdev .web-img,
+    .Python .Python-img,
+    .c .c-img {
+        order: 1 !important;
+    }
+
+    .webdev .web-paragraph,
+    .Python .Python-paragraph,
+    .c .c-paragraph {
+        order: 2 !important;
+    }
+}
